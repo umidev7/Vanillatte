@@ -64,6 +64,22 @@ img {
   max-width: var(--site-max-width);
 }
 
+.section-title {
+  text-align: center;
+  padding: 60px 0 100px;
+  text-transform: uppercase;
+  font-size: var(--font-size-xl);
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 5px;
+  margin: 10px auto 0;
+  border-radius: var(--border-radius-s);
+  background: var(--secondary-color);
+}
 /*navbar styling*/
 header {
   position: fixed;
@@ -187,11 +203,45 @@ header .navbar {
   align-items: center;
 }
 
+.about-section .about-details {
+  max-width: 50%;
+  
+  text-align: center;
+ 
+}
+
 .about-section .about-image-wrapper .about-image {
   width: 400px;
   height: 400px;
   object-fit: cover;
-  border-radius: var(--border-radius-circle);
+  border-radius: 50%;
+}
+
+.about-section .about-details .section-title {
+  padding: 0;
+}
+
+.about-section .about-details .text {
+  line-height: 30px;
+  margin: 50px 0 30px;
+  text-align: center;
+  font-size: var(--font-size-m);
+}
+
+.about-section .social-link-list {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.about-section .social-link-list .social-link {
+  font-size: var(--font-size-l);
+  color: var(--primary-color);
+  transition: all 0.2s ease;
+}
+
+.about-section .social-link-list .social-link:hover {
+  color: var(--secondary-color);
 }
 
 /* Responsive media query code for max-width 900px */
