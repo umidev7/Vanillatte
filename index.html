@@ -7,6 +7,8 @@
 
     <!-- Linking font awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" >
+    <!-- Linking Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -130,36 +132,40 @@
             <h2 class="section-title">Reviews</h2>
             <div class="section-content">
                 <!-- Review items will be dynamically inserted here -->
-                 <div class="slider-container">
+                 <div class="slider-container swiper">
                     <div class="slider-wrapper">
-                        <ul class="review-list">
+                        <ul class="review-list swiper-wrapper">
                             <!-- Review items will be dynamically inserted here -->
-                             <li class="review">
+                             <li class="review swiper-slide">
                                 <img src="images/umidjon2.jpg" alt="User 1" class="review-image">
                                 <h3 class="reviewer-name">Umidjon Alisherov</h3>
                                 <i class="feedback">"Loved the Vanilla Latte! It was creamy, smooth, and perfectly sweet. Definitely my new favorite coffee!"</i>
                             </li>
-                            <li class="review">
+                            <li class="review swiper-slide">
                                 <img src="images/beka1.jpg" alt="User 2" class="review-image">
                                 <h3 class="reviewer-name">Kydyrmaev Bekbolot</h3>
                                 <i class="feedback">"Great espresso blend! Smooth and bold flavor. Fast shipping too!"</i>
                             </li>
-                            <li class="review">
+                            <li class="review swiper-slide">
                                 <img src="images/abdulaziz1.jpg" alt="User 3" class="review-image">
                                 <h3 class="reviewer-name">Abdulaziz Rakhimov</h3>
                                 <i class="feedback">"Excellent mocha flavor! Fresh and aromatic. Quick shipping!"</i>
                             </li>
-                            <li class="review">
+                            <li class="review swiper-slide">
                                 <img src="images/nawaf1.jpg" alt="User 4" class="review-image">
                                 <h3 class="reviewer-name">Nawaf Alotaibi</h3>
                                 <i class="feedback">"Excellent quality! Fresh beans and quick delivery. Highly recommend!"</i>
                             </li>
-                            <li class="review">
+                            <li class="review swiper-slide">
                                 <img src="images/elonmusk1.jpg" alt="User 5" class="review-image">
                                 <h3 class="reviewer-name">Elon Musk</h3>
                                 <i class="feedback">"Best decaf I've tried! Smooth and flavorful. Arrived promptly!"</i>
                             </li>
                         </ul>
+
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
                     </div>
 
                  </div>
@@ -168,7 +174,10 @@
 
     </main>
 
-    
+    <!-- linking Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- linking custom JS -->
     <script src="script.js"></script>
 </body>
 </html>
