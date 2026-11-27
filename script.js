@@ -6,19 +6,24 @@ menuOpenButton.addEventListener("click", () => {
   document.body.classList.toggle("show-mobile-menu");
 });
 
-menuCloseButton.addEventListener("click", () => {
-  // Toggle the 'show-mobile-menu' class on the body element
-  document.body.classList.toggle("show-mobile-menu");
-});
 
-const swiper = new Swiper('.swiper', {
-  // Optional parameters
-  direction: 'vertical',
+// Close the mobile menu when the close button is clicked
+menuCloseButton.addEventListener("click", () => menuOpenButton.click());
+ 
+  
+
+
+// Initialize Swiper
+const swiper = new Swiper('.slider-wrapper', {
   loop: true,
+  grabCursor: true,
+  spacesBetween: 25,
 
   // If we need pagination
   pagination: {
     el: '.swiper-pagination',
+    clickable: true,
+    dynamicBullets: true,
   },
 
   // Navigation arrows
@@ -27,8 +32,17 @@ const swiper = new Swiper('.swiper', {
     prevEl: '.swiper-button-prev',
   },
 
-  // And if we need scrollbar
-  scrollbar: {
-    el: '.swiper-scrollbar',
-  },
+  // Responsive breakpoints
+  breakpoints: {
+    0: {
+      slidesPerView: 1
+    },
+       768: {
+      slidesPerView: 2
+    },
+       1024: {
+      slidesPerView: 3
+    },
+
+}
 });
